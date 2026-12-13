@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Rakshit Mulya — IT Project Management, Infrastructure Modernization and Customer Success professional based in Abu Dhabi, UAE.">
+  <title>Rakshit Mulya | Technology, Delivery & Customer Success</title>
+  <style>
+    :root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10233a;--line:#203650;--text:#edf4ff;--muted:#a8bad0;--blue:#55a6ff;--cyan:#65d4f2;--white:#fff;--max:1120px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% -10%,#12335a 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+    a{color:inherit;text-decoration:none} .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(7,17,31,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(120,160,205,.16)}
+    .navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.08em;font-size:14px}.brand span{color:var(--blue)}
+    .links{display:flex;gap:25px;color:var(--muted);font-size:13px}.links a:hover{color:var(--white)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:9px;background:linear-gradient(120deg,#2f83e6,#4cb7e8);color:#03101e;font-weight:800;font-size:13px;border:0;cursor:pointer;box-shadow:0 10px 28px #1673c52b}
+    .btn.secondary{background:transparent;color:var(--text);border:1px solid #385777;box-shadow:none}
+    .hero{padding:92px 0 74px;display:grid;grid-template-columns:1.45fr .75fr;align-items:center;gap:55px}
+    .eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-.055em;margin:18px 0}
+    h1 em{font-style:normal;color:var(--blue)} .lead{font-size:18px;color:#c0cfe0;max-width:690px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 22px}
+    .availability{color:#9db2c9;font-size:13px}.dot{display:inline-block;width:7px;height:7px;background:#51d49b;border-radius:50%;margin-right:8px;box-shadow:0 0 12px #51d49b}
+    .portrait{min-height:390px;border:1px solid #315071;border-radius:22px;background:linear-gradient(150deg,#122b48,#0a1727 70%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .portrait:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:#237ed0;filter:blur(90px);opacity:.2;right:-80px;top:-80px}
+    .photo-placeholder{position:relative;text-align:center;padding:25px;color:#a9c2dc;max-width:270px}
+    .avatar{width:130px;height:130px;border-radius:50%;margin:0 auto 20px;border:2px solid #5caeff;background:linear-gradient(145deg,#173d63,#0a1727);display:grid;place-items:center;font-size:38px;font-weight:800;color:#d7edff;overflow:hidden}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    .photo-placeholder strong{display:block;color:#eaf4ff;font-size:14px}.photo-placeholder small{display:block;margin-top:8px;line-height:1.5}
+    section{padding:66px 0;border-top:1px solid rgba(130,165,205,.13)}
+    .section-head{max-width:700px;margin-bottom:30px}.section-head h2{font-size:clamp(27px,4vw,39px);letter-spacing:-.035em;line-height:1.15;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:35px}
+    .stat,.card,.project,.timeline-item{background:linear-gradient(145deg,rgba(16,35,58,.95),rgba(10,24,41,.95));border:1px solid var(--line);border-radius:15px}
+    .stat{padding:21px}.stat b{font-size:32px;display:block;letter-spacing:-.04em}.stat span{font-size:12px;color:var(--muted)}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .card{padding:23px}.card .icon{color:var(--cyan);font-size:20px}.card h3,.project h3{margin:12px 0 7px;font-size:17px}.card p,.project p{color:var(--muted);font-size:14px;margin:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .taglist{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.tag{border:1px solid #2c4968;background:#10243a;color:#c8d9eb;padding:7px 11px;border-radius:7px;font-size:12px}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.project{padding:24px}.project .kicker{color:var(--cyan);font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
+    .project ul{padding-left:18px;color:var(--muted);font-size:13px;margin-bottom:0}.project li{margin:5px 0}
+    .timeline{display:grid;gap:12px}.timeline-item{padding:19px 22px;display:grid;grid-template-columns:175px 1fr;gap:20px}.timeline-item time{color:var(--cyan);font-size:12px;font-weight:800}.timeline-item h3{font-size:16px;margin:0 0 4px}.timeline-item p{margin:0;color:var(--muted);font-size:13px}
+    .contact{background:linear-gradient(135deg,#102947,#0b192b);border:1px solid #2a4a6b;border-radius:20px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .contact h2{font-size:30px;line-height:1.15;margin:7px 0}.contact p{color:var(--muted);margin:0}
+    footer{padding:25px 0 38px;color:#7f94ac;font-size:12px;display:flex;justify-content:space-between;gap:20px}
+    .note{font-size:11px;color:#8197af;margin-top:18px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 50px;gap:28px}.portrait{min-height:300px}.stats{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.split{grid-template-columns:1fr}.links{display:none}.project-grid{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:5px}.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:440px){.wrap{width:min(100% - 30px,var(--max))}.stats{gap:8px}.stat{padding:15px}.stat b{font-size:27px}.hero{padding-top:52px}}
+  </style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="#top">RAKSHIT <span>MULYA</span></a>
+  <nav class="links"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Selected work</a><a href="#journey">Experience</a><a href="#contact">Contact</a></nav>
+  <a class="btn secondary" href="mailto:rmulya1@gmail.com?subject=Professional%20Opportunity">Let's connect</a>
+</div></header>
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">IT Project Management · Customer Success · Service Delivery</div>
+      <h1>Turning technology initiatives into <em>business outcomes.</em></h1>
+      <p class="lead">I connect people, technology and execution — coordinating infrastructure initiatives, aligning stakeholders and building customer relationships that create lasting value.</p>
+      <div class="actions"><a class="btn" href="#contact">Discuss an opportunity&nbsp; ↗</a><a class="btn secondary" href="#work">Explore selected work</a></div>
+      <div class="availability"><span class="dot"></span>Based in Abu Dhabi, UAE · Open to permanent opportunities</div>
+    </div>
+    <div class="portrait">
+      <div class="photo-placeholder">
+        <div class="avatar" id="avatar"><span>RM</span></div>
+        <strong>Professional portrait</strong>
+        <small>Replace this placeholder with your professional photograph before publishing.</small>
+      </div>
+    </div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">The professional snapshot</div><h2>Customer perspective. Project discipline. Technology execution.</h2>
+      <p>My experience spans customer-facing operations, enterprise support, service delivery and IT infrastructure project coordination. I bring a practical, relationship-led approach to complex work: clarify the outcome, align the people, manage dependencies and keep delivery moving.</p></div>
+    <div class="stats">
+      <div class="stat"><b>47+</b><span>IT and technology initiatives coordinated</span></div>
+      <div class="stat"><b>10+</b><span>Years in customer-facing roles</span></div>
+      <div class="stat"><b>30+</b><span>Technology and service vendors coordinated</span></div>
+      <div class="stat"><b>7</b><span>Direct reports in team leadership experience</span></div>
+    </div>
+  </div></section>
+
+  <section id="expertise"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Where I add value</div><h2>Connecting delivery with the customer experience.</h2></div>
+    <div class="grid3">
+      <article class="card"><div class="icon">◈</div><h3>IT Project Coordination</h3><p>Infrastructure initiatives, delivery planning, milestones, dependencies, RFQs, BOM coordination, stakeholder updates and vendor alignment.</p></article>
+      <article class="card"><div class="icon">◎</div><h3>Customer Success & Relationships</h3><p>Customer engagement, onboarding coordination, issue resolution, escalation management, service reviews and long-term relationship building.</p></article>
+      <article class="card"><div class="icon">⌁</div><h3>IT Service Delivery</h3><p>Service performance, SLA coordination, ITSM processes, operational improvements and cross-functional delivery management.</p></article>
+    </div>
+    <div class="split" style="margin-top:18px">
+      <article class="card"><h3>Technology & platforms</h3><p>Coordination and working exposure across enterprise technology environments.</p><div class="taglist"><span class="tag">Microsoft 365</span><span class="tag">Intune</span><span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">Cisco</span><span class="tag">HPE / Aruba</span><span class="tag">Fortinet</span><span class="tag">Zoho Projects</span><span class="tag">ManageEngine</span><span class="tag">Freshservice</span><span class="tag">Salesforce</span><span class="tag">MS Planner</span></div></article>
+      <article class="card"><h3>How I work</h3><p>Structured without being rigid. Customer-led without losing sight of delivery realities. I value clear ownership, transparent communication, practical problem-solving and measurable outcomes.</p><div class="taglist"><span class="tag">Stakeholder management</span><span class="tag">Vendor coordination</span><span class="tag">Commercial coordination</span><span class="tag">Escalation management</span><span class="tag">Cross-functional teamwork</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="work"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Selected experience</div><h2>Technology initiatives I've helped move forward.</h2><p>Representative areas of coordination and delivery. Project details can be expanded into case studies where disclosure is permitted.</p></div>
+    <div class="project-grid">
+      <article class="project"><div class="kicker">Infrastructure modernization</div><h3>On-premises platform to Azure</h3><p>Supported discovery, landing-zone planning and migration coordination across technical and business stakeholders.</p><ul><li>Discovery phase coordination</li><li>Cloud and dependency alignment</li><li>Cutover planning and stakeholder communication</li></ul></article>
+      <article class="project"><div class="kicker">Workplace technology</div><h3>Training room modernization</h3><p>Coordinated a 252-laptop training-room modernization initiative, including device and vendor coordination.</p><ul><li>Hardware and vendor alignment</li><li>Refurbishment options considered to manage cost</li><li>Deployment coordination</li></ul></article>
+      <article class="project"><div class="kicker">IT service management</div><h3>ITSM and project tooling</h3><p>Supported evaluation and coordination of service and project management platforms to improve visibility and operational workflows.</p><ul><li>Zoho Projects and ManageEngine exposure</li><li>Freshservice coordination</li><li>Access, reporting and stakeholder requirements</li></ul></article>
+      <article class="project"><div class="kicker">Vendor & sustainability coordination</div><h3>Technology lifecycle and e-waste</h3><p>Coordinated multi-party engagement around IT asset lifecycle and e-waste initiatives across locations.</p><ul><li>Vendor and stakeholder coordination</li><li>Asset lifecycle discussions</li><li>Multi-location operational alignment</li></ul></article>
+    </div>
+    <p class="note">Project descriptions are intentionally high-level and should be checked for client confidentiality before public release.</p>
+  </div></section>
+
+  <section id="journey"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Career journey</div><h2>A career built around service, relationships and execution.</h2><p>Experience across technology support, customer operations, quality leadership and IT project coordination.</p></div>
+    <div class="timeline">
+      <div class="timeline-item"><time>Aug 2025 – Present</time><div><h3>Vee Healthtek · Assistant Project Manager & Customer Success</h3><p>IT infrastructure and technology project coordination, customer and executive stakeholder engagement, vendor management and service delivery initiatives.</p></div></div>
+      <div class="timeline-item"><time>Feb 2021 – Dec 2022</time><div><h3>Cloudera · Customer Interaction Specialist</h3><p>Enterprise customer support and account interactions, with focus on SLA performance, issue resolution and customer experience.</p></div></div>
+      <div class="timeline-item"><time>Jun 2016 – Feb 2021</time><div><h3>Concentrix · Lead – Quality & Training</h3><p>Quality operations, coaching, training and service performance in a customer-facing environment.</p></div></div>
+      <div class="timeline-item"><time>Apr 2014 – Jun 2016</time><div><h3>Mphasis · Senior Technical Support Engineer</h3><p>Technical support across enterprise desktop and hardware environments, with a focus on first-contact resolution and customer satisfaction.</p></div></div>
+    </div>
+    <p class="note">Dates and titles should be cross-checked against the latest approved CV before publishing.</p>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact"><div><div class="eyebrow">Start a conversation</div><h2>Have a challenge worth solving?</h2><p>I'm open to conversations around IT Project Management, Customer Success and IT Service Delivery opportunities in the UAE.</p></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="mailto:rmulya1@gmail.com?subject=Professional%20Opportunity">Email me</a><a class="btn secondary" href="https://www.linkedin.com/in/rmulya/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" href="https://wa.me/971506715337" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+    <p class="note">Email: rmulya1@gmail.com · Phone: +971 50 671 5337 · Abu Dhabi, UAE</p>
+  </div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Rakshit Mulya. All rights reserved.</span><span>Technology · Delivery · Customer Success</span></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
